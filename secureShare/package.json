@@ -1,0 +1,47 @@
+{
+  "name": "secureshare",
+  "version": "1.0.0",
+  "description": "Blockchain-based secure file sharing platform with IPFS and encryption",
+  "main": "truffle-config.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "compile": "truffle compile",
+    "migrate": "truffle migrate",
+    "test": "truffle test",
+    "dev": "truffle develop",
+    "ganache": "ganache-cli -p 7545",
+    "client": "cd client && npm start",
+    "install-all": "npm install && cd client && npm install && cd ../backend && npm install"
+  },
+  "keywords": [
+    "blockchain",
+    "ethereum",
+    "ipfs",
+    "encryption",
+    "file-sharing",
+    "web3",
+    "solidity",
+    "react"
+  ],
+  "author": "SecureShare Team",
+  "license": "MIT",
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.9.3",
+    "@truffle/hdwallet-provider": "^2.1.15",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@truffle/contract": "^4.6.31",
+    "chai": "^4.3.10",
+    "ganache": "^7.9.1",
+    "ganache-cli": "^6.12.2",
+    "truffle": "^5.11.5",
+    "truffle-assertions": "^0.9.2"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  }
+}

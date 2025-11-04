@@ -1,0 +1,26 @@
+{
+  "name": "secureshare-backend",
+  "version": "1.0.0",
+  "description": "SecureShare backend utilities for encryption and IPFS",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "keywords": [
+    "encryption",
+    "ipfs",
+    "aes",
+    "sha256",
+    "blockchain"
+  ],
+  "author": "SecureShare Team",
+  "license": "MIT",
+  "dependencies": {
+    "ipfs-http-client": "^60.0.1",
+    "crypto": "^1.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
